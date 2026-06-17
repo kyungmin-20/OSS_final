@@ -15,7 +15,7 @@
 | Frontend | Streamlit |
 | Backend | FastAPI |
 | 컨테이너 | Docker, Docker Compose |
-| 배포 | AWS EC2 (t2.micro) |
+| 배포 | AWS EC2 |
 
 ## 프로젝트 구조
 
