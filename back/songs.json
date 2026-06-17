@@ -1,0 +1,656 @@
+{
+  "행복_발라드": [
+    {
+      "title": "IU - 봄 사랑 벚꽃 말고",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    }
+  ],
+  "행복_팝송": [
+    {
+      "title": "The Kid LAROI - BABY I'M BACK",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "Justus Bennetts - Tom Brady",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "Wes Nelson - Yellow",
+      "activity": [
+        "드라이브",
+        "운동",
+        "휴식"
+      ]
+    },
+    {
+      "title": "Vedo - You Got It",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "Sean Kingston - Eenie Meenie",
+      "activity": [
+        "드라이브",
+        "운동",
+        "여행",
+        "휴식"
+      ]
+    },
+    {
+      "title": "byjaye - Say So",
+      "activity": [
+        "드라이브",
+        "휴식",
+        "여행"
+      ]
+    },
+    {
+      "title": "marc indigo - boy for the weekend",
+      "activity": [
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "Kelly is Green - My Cat",
+      "activity": [
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "Kelly is Green - Can I Text You?",
+      "activity": [
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "d4vd - Feel It",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "Blanks - Breathe In Breathe Out",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    }
+  ],
+  "행복_인디 음악": [
+    {
+      "title": "Ivory - oah",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "Kkuek - 하늘이 예뻐서",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "THEY. - Rotation",
+      "activity": [
+        "드라이브",
+        "운동",
+        "휴식"
+      ]
+    },
+    {
+      "title": "허성현 - MBT",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "나플라 - apple pie",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "GEMINI(제미나이) - UFO",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "창모 - BAPE",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    }
+  ],
+  "행복_밴드 음악": [
+    {
+      "title": "LATENCY - MALIBU",
+      "activity": [
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "쏜애플 - 시퍼런 봄",
+      "activity": [
+        "운동",
+        "여행"
+      ]
+    }
+  ],
+  "슬픔_발라드": [
+    {
+      "title": "서준 - 이별쯤은",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "ONSEON - 그때 너에게 나는",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "이민석 - 초연",
+      "activity": [
+        "휴식",
+        "드라이브",
+        "여행",
+        "운동"
+      ]
+    },
+    {
+      "title": "도후 - Love again",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "하현상 - 기다려줘",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "도후 - U",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "슬픔_팝송": [
+    {
+      "title": "Kehlani - Folded",
+      "activity": [
+        "휴식",
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "GIVĒON - Heartbreak Anniversary",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "Teddy Swims - Mr. Know It All",
+      "activity": [
+        "여행",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Anthony Watts - Woulda Coulda Shoulda",
+      "activity": [
+        "여행",
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "Connor Kauffman - Bleed",
+      "activity": [
+        "운동",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Matt Terry - Sucker for You",
+      "activity": [
+        "운동",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Allen Haley - TAKEN BACK",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Here At Last - Bloodshot",
+      "activity": [
+        "운동",
+        "여행"
+      ]
+    },
+    {
+      "title": "Halsey - 3am",
+      "activity": [
+        "운동",
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "byjaye - Call Me Stupid",
+      "activity": [
+        "운동"
+      ]
+    },
+    {
+      "title": "afterandafter - We Can't Let Go",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Kelly is Green - SO BAD",
+      "activity": [
+        "운동",
+        "여행"
+      ]
+    },
+    {
+      "title": "SISO Wave - Only Friend",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "marQ - Farewell",
+      "activity": [
+        "드라이브"
+      ]
+    }
+  ],
+  "슬픔_인디 음악": [
+    {
+      "title": "afterandafter - Toxic Loop",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "afterandafter - The Carousel",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "현서 (HYUN SEO) - 친구도 아니고 연인도 아니고",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Kkuek - 길",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "YUBBY - 그럭저럭",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "123 - 봄",
+      "activity": [
+        "휴식",
+        "운동"
+      ]
+    },
+    {
+      "title": "아이보리 - 이런 이별",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "슬픔_밴드 음악": [
+    {
+      "title": "데이식스 - 예뻤어",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "can't be blue - take it anymore",
+      "activity": [
+        "휴식",
+        "드라이브",
+        "운동",
+        "여행"
+      ]
+    },
+    {
+      "title": "can't be blue - 사랑이라 했던 말 속에서",
+      "activity": [
+        "휴식",
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "can't be blue - Is you",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "can't be blue - Black Tesla",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    }
+  ],
+  "설렘_발라드": [
+    {
+      "title": "버스커버스커 - 봄봄봄",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "빅뱅 - Love Song",
+      "activity": [
+        "드라이브",
+        "휴식",
+        "운동",
+        "여행"
+      ]
+    }
+  ],
+  "설렘_팝송": [
+    {
+      "title": "Josef Salvat - call on me",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Marko - Addicted",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "4batz - act ii: date @ 8 [remix]",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "Daniel Jenkins - beg for you.",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    },
+    {
+      "title": "Joh! - ABG",
+      "activity": [
+        "드라이브",
+        "휴식",
+        "운동"
+      ]
+    }
+  ],
+  "설렘_인디 음악": [
+    {
+      "title": "OSUN - U",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "Gist - Why U",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "Jack Gray - AdaLINE",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "Kelly is Green - Can't I Like You (2026)",
+      "activity": [
+        "드라이브",
+        "휴식",
+        "운동",
+        "여행"
+      ]
+    },
+    {
+      "title": "ONSEEON - 사랑지각",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Kid Wine - 않았음해",
+      "activity": [
+        "드라이브",
+        "운동"
+      ]
+    }
+  ],
+  "설렘_밴드 음악": [
+    {
+      "title": "데이식스 - I Loved You",
+      "activity": [
+        "드라이브"
+      ]
+    }
+  ],
+  "지침_발라드": [
+    {
+      "title": "이적 - 걱정말아요 그대",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "지침_팝송": [
+    {
+      "title": "Coldplay - Fix You",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "지침_인디 음악": [
+    {
+      "title": "YdBB - LETTER",
+      "activity": [
+        "여행"
+      ]
+    },
+    {
+      "title": "seshin - Back in time",
+      "activity": [
+        "여행"
+      ]
+    },
+    {
+      "title": "데이먼스 이어 - Untitled_02",
+      "activity": [
+        "휴식"
+      ]
+    },
+    {
+      "title": "검정치마 - 1:05",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "V.et - 분명 이쯤에는",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "너드커넥션 - 좋은 밤 좋은 꿈",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "지침_밴드 음악": [
+    {
+      "title": "데이식스 - Zombie",
+      "activity": [
+        "운동",
+        "드라이브",
+        "여행",
+        "휴식"
+      ]
+    }
+  ],
+  "집중_발라드": [
+    {
+      "title": "IU - 밤편지",
+      "activity": [
+        "휴식"
+      ]
+    }
+  ],
+  "집중_팝송": [
+    {
+      "title": "Coldplay - Viva la Vida",
+      "activity": [
+        "운동",
+        "드라이브",
+        "여행"
+      ]
+    }
+  ],
+  "집중_인디 음악": [
+    {
+      "title": "Rym - 10count",
+      "activity": [
+        "운동",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Jackson Laird - Microdose",
+      "activity": [
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Ned Kelly - Zafty",
+      "activity": [
+        "운동"
+      ]
+    },
+    {
+      "title": "ALX - Crazy",
+      "activity": [
+        "휴식",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "Lil Uzi Vert - 20 Min",
+      "activity": [
+        "운동"
+      ]
+    },
+    {
+      "title": "LIKETHISprod - B talkin'",
+      "activity": [
+        "운동",
+        "드라이브"
+      ]
+    }
+  ],
+  "집중_밴드 음악": [
+    {
+      "title": "SPYAIR - サムライハート(Some Like It Hot!!)",
+      "activity": [
+        "운동",
+        "드라이브"
+      ]
+    },
+    {
+      "title": "OFFICIAL HIGE DANDISM - Subtitle",
+      "activity": [
+        "드라이브",
+        "휴식"
+      ]
+    },
+    {
+      "title": "SHO-SENSEI!! - 道路工事",
+      "activity": [
+        "운동",
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "실리카겔 - NO PAIN",
+      "activity": [
+        "운동",
+        "휴식",
+        "드라이브",
+        "여행"
+      ]
+    },
+    {
+      "title": "SHO-SENSEI!! - 国道",
+      "activity": [
+        "운동"
+      ]
+    }
+  ]
+}
